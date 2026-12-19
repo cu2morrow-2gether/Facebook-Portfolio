@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Diorene Mae Moralde | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HOME: cover + profile -->
+<header id="home" class="hero">
+  <div class="cover">
+    <img src="assets/cover.jpg" alt="" onerror="this.remove()">
+    <span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span>
+    <span class="pill">&hearts; BSIT student &amp; aspiring web developer</span>
+  </div>
+  <div class="profile">
+    <div class="avatar"><img src="assets/photo.jpg" alt="Profile picture of Diorene Mae Moralde" onerror="this.remove()"></div>
+    <div class="who">
+      <h1>Diorene Mae Moralde <span>(Maki)</span></h1>
+      <p class="sub">Polytechnic University of the Philippines</p>
+      <div class="flowers" aria-hidden="true">&#10047; &#10047; &#10047; &#10047; &#10047;</div>
+    </div>
+    <div class="actions">
+      <a class="btn" href="#contact">Message me</a>
+      <a class="btn alt" href="https://github.com/your-username">GitHub</a>
+    </div>
+  </div>
+</header>
+
+<div class="tabbar">
+  <nav class="tabs" aria-label="Main menu">
+    <a href="#home">Home</a>
+    <a href="#about">About Me</a>
+    <a href="#skills">Skills</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</div>
+
+<main class="page">
+
+  <!-- left column -->
+  <aside class="side">
+    <div class="card">
+      <h2>Intro</h2>
+      <h3 class="welcome">Welcome to My Portfolio Website!</h3>
+      <p>Hello! I am Diorene Mae Moralde, but you can call me Maki. I am a BSIT student at the Polytechnic University of the Philippines and an aspiring web developer who loves building websites and database systems.</p>
+      <ul class="facts">
+        <li>Studies BSIT at PUP, Sta. Mesa</li>
+        <li>Lives in Manila, Philippines</li>
+        <li><a href="https://github.com/your-username">github.com/your-username</a></li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><h2>Photos</h2><a href="#gallery">See all photos</a></div>
+      <div class="thumbs">
+        <img src="assets/project1.svg" alt="Preview of project 1">
+        <img src="assets/project2.svg" alt="Preview of project 2">
+        <img src="assets/project3.svg" alt="Preview of project 3">
+      </div>
+    </div>
+  </aside>
+
+  <!-- right column (feed) -->
+  <div class="feed">
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="card">
+        <h2>About Me</h2>
+        <h3>Personal background</h3>
+        <p>I am a second-year Information Technology student from the Philippines. I enjoy turning ideas into working programs, from small web pages to full group projects.</p>
+
+        <h3>Educational background</h3>
+        <p><strong>Bachelor of Science in Information Technology</strong><br>Polytechnic University of the Philippines, Sta. Mesa, Manila (present)</p>
+        <p><strong>Senior High School</strong><br>Your school name and strand here</p>
+
+        <div class="two">
+          <div class="panel">
+            <h3>Hobbies</h3>
+            <ul><li>Building websites</li><li>Designing user interfaces</li><li>Add your own hobby</li></ul>
+          </div>
+          <div class="panel">
+            <h3>Interests</h3>
+            <ul><li>Web development</li><li>Databases</li><li>Cybersecurity</li></ul>
+          </div>
+        </div>
+
+        <h3>Goals and ambitions</h3>
+        <ol><li>Graduate with my BSIT degree</li><li>Land an internship as a web developer</li><li>Build and launch my own web app</li></ol>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <div class="card">
+        <h2>Skills</h2>
+        <div class="two top">
+          <div class="stack">
+            <div class="panel">
+              <h3>Technical skills</h3>
+              <ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Java</li><li>MySQL</li></ul>
+            </div>
+            <div class="panel">
+              <h3>Soft skills</h3>
+              <ul><li>Communication skills</li><li>Problem solving</li><li>Teamwork</li></ul>
+            </div>
+          </div>
+          <div class="panel">
+            <h3>Progress</h3>
+            <div class="bar"><label for="p-html">HTML</label><progress id="p-html" value="85" max="100"></progress></div>
+            <div class="bar"><label for="p-css">CSS</label><progress id="p-css" value="75" max="100"></progress></div>
+            <div class="bar"><label for="p-js">JavaScript</label><progress id="p-js" value="60" max="100"></progress></div>
+            <div class="bar"><label for="p-java">Java</label><progress id="p-java" value="70" max="100"></progress></div>
+            <div class="bar"><label for="p-sql">MySQL</label><progress id="p-sql" value="65" max="100"></progress></div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <caption>Skills summary</caption>
+            <thead><tr><th>Skill</th><th>Category</th><th>Level</th></tr></thead>
+            <tbody>
+              <tr><td>HTML</td><td>Web development</td><td>Advanced beginner</td></tr>
+              <tr><td>CSS</td><td>Web development</td><td>Intermediate</td></tr>
+              <tr><td>JavaScript</td><td>Web development</td><td>Beginner</td></tr>
+              <tr><td>Java</td><td>Programming</td><td>Intermediate</td></tr>
+              <tr><td>MySQL</td><td>Database</td><td>Intermediate</td></tr>
+              <tr><td>Communication</td><td>Soft skill</td><td>Good</td></tr>
+              <tr><td>Problem solving</td><td>Soft skill</td><td>Good</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery">
+      <div class="card">
+        <div class="card-head"><h2>Gallery</h2><a href="https://github.com/your-username">More on GitHub</a></div>
+        <div class="gallery">
+          <figure><img src="assets/project1.svg" alt="Placeholder screenshot for Student Record Management System"><figcaption>Figure 1: Student Record Management System (Java Swing + MySQL)</figcaption></figure>
+          <figure><img src="assets/project2.svg" alt="Placeholder screenshot for LabSeat"><figcaption>Figure 2: LabSeat, a computer lab seat reservation prototype</figcaption></figure>
+          <figure><img src="assets/project3.svg" alt="Placeholder screenshot for Ginhawa Haus"><figcaption>Figure 3: Ginhawa Haus network design (Cisco Packet Tracer)</figcaption></figure>
+          <figure><img src="assets/project4.svg" alt="Placeholder screenshot for CyberAware Campus"><figcaption>Figure 4: CyberAware Campus, a cybersecurity awareness system</figcaption></figure>
+          <figure><img src="assets/project5.svg" alt="Placeholder screenshot for Meet Class Monitor"><figcaption>Figure 5: Meet Class Monitor, a participation tracker</figcaption></figure>
+          <figure><img src="assets/project6.svg" alt="Placeholder screenshot for Shelfscape"><figcaption>Figure 6: Shelfscape, a cozy digital library web app</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="card">
+        <h2>Contact information</h2>
+        <dl class="info">
+          <dt>Email</dt><dd><a href="mailto:you@email.com">you@email.com</a></dd>
+          <dt>Phone</dt><dd><a href="tel:+639000000000">+63 900 000 0000</a></dd>
+          <dt>GitHub</dt><dd><a href="https://github.com/your-username">github.com/your-username</a></dd>
+          <dt>Location</dt><dd>Manila, Philippines</dd>
+        </dl>
+      </div>
+
+      <div class="card">
+        <h2>Send me a message</h2>
+        <form id="contact-form" novalidate>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message here" required></textarea>
+          <p id="form-error" class="error" role="alert"></p>
+          <button type="submit" class="btn">Submit</button>
+        </form>
+      </div>
+
+      <div class="card">
+        <h2>Business card</h2>
+        <div class="card-wrap">
+          <div id="card">
+            <div>
+              <h4>Diorene Mae Moralde</h4>
+              <div class="role">BSIT student</div>
+              <div class="lines">you@email.com<br>+63 900 000 0000<br>github.com/your-username</div>
+            </div>
+            <div id="qr"></div>
+          </div>
+          <button type="button" class="btn" id="dl">Download card as image</button>
+          <p class="hint">Scanning the QR code opens this portfolio.</p>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer><p>&copy; 2026 Diorene Mae Moralde. Built with HTML, CSS and JavaScript.</p></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
